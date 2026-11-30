@@ -10,7 +10,7 @@ public:
         // we can simply compare the last element of pre with the first of cur
         // if cur<pre , then these are overlapped
 
-        for(auto interval : intervals)
+        for(auto &interval : intervals)
         {
             if(ans.empty() || interval[0]>ans.back()[1])
             {
