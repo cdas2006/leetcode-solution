@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/cdas2006/leetcode-solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2785-sort-vowels-in-a-string](https://github.com/cdas2006/leetcode-solution/tree/master/2785-sort-vowels-in-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/cdas2006/leetcode-solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3983-subsequence-after-one-replacement](https://github.com/cdas2006/leetcode-solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/cdas2006/leetcode-solution/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/cdas2006/leetcode-solution/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/cdas2006/leetcode-solution/tree/master/0876-middle-of-the-linked-list) |
+| [3983-subsequence-after-one-replacement](https://github.com/cdas2006/leetcode-solution/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
