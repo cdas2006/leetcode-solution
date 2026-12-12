@@ -6,16 +6,15 @@ public:
         long long smax = 0;
 
         for (int i = 0; i < nums.size(); i++) {
-            int x = abs(nums[i]);
 
-            if (x > maxi) 
+            if (abs(nums[i]) > maxi) 
             {
                 smax = maxi;
-                maxi = x;
+                maxi = abs(nums[i]);
             }
-            else if (x > smax) 
+            else if (abs(nums[i]) > smax) 
             {
-                smax = x;
+                smax = abs(nums[i]);
             }
         }
 
