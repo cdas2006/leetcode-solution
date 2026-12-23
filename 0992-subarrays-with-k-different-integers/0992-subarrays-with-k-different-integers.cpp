@@ -19,7 +19,7 @@ public:
             // increase the window size till count==k
 
             // decrease the window size when count becomes equal k
-            while(count>=k)
+            while(count==k)
             {
                 total += n-end;
                 freq[nums[start]]--;
@@ -46,7 +46,7 @@ public:
             // increase the window size till count==k
 
             // decrease the window size when count becomes equal k
-            while(count>=k+1)
+            while(count==k+1)
             {
                 total -= n-end;
                 freq[nums[start]]--;
