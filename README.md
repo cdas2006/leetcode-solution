@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/cdas2006/leetcode-solution/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/cdas2006/leetcode-solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/cdas2006/leetcode-solution/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/cdas2006/leetcode-solution/tree/master/0278-first-bad-version) |
 | [0713-subarray-product-less-than-k](https://github.com/cdas2006/leetcode-solution/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/cdas2006/leetcode-solution/tree/master/0852-peak-index-in-a-mountain-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/cdas2006/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -455,4 +456,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/cdas2006/leetcode-solution/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/cdas2006/leetcode-solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
